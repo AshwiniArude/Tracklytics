@@ -68,5 +68,3 @@ It combines **project management**, **task tracking**, and **analytics dashboard
 - AWS (EC2 / S3)  
 
 ---
-
-## 🏗️ System Architecture
